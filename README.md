@@ -78,7 +78,11 @@ Zero dependencies. Zero frameworks. Zero build step.
 SectionDescriptionHeroName, role, tech pills, key stats, CTA buttons, animated profile photoAboutBio, highlight cards, quantified impact bars, "What I bring" listSkills6 categorized skill cards — DevOps, AI/ML, Backend, Languages, Observability, DatabasesExperienceTimeline with 3 roles — full bullet points, tech tags, datesProjects6 project cards with animated highlights, metric strips, architecture pillsPublications2 arXiv research papers with bullet summariesEducationDegree cards + trainings + leadershipResumePreview card + download buttonContactLinks to email, phone, LinkedIn, arXiv papers
 
 📬 Contact
-📧 Emailmomtrimo@gmu.edu📧 Alt Emailmaheedhar.msinusa@gmail.com📱 Phone+1 (571) 663-8140💼 LinkedInlinkedin.com/in/omtri-m-maheedhar-sai📑 ResearchTRUST Agents — arXiv:2604.12184📑 ResearchMultilingual LM — arXiv:2502.04269
+📧 Emailmomtrimo@gmu.edu📧 Alt Emailmaheedhar.msinusa@gmail.com
+📱 Phone+1 (571) 663-8140
+💼 LinkedInlinkedin.com/in/omtri-m-maheedhar-sai
+📑 ResearchTRUST Agents — arXiv:2604.12184
+📑 ResearchMultilingual LM — arXiv:2502.04269
 
 📜 License
 This portfolio is open source — feel free to fork and adapt it for your own use.
