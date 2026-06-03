@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maheedhar Sai Omtri Mohan — Software Engineer · DevOps · AI/ML</title>
+
+<!-- ============================================================
+  PORTFOLIO FILE STRUCTURE
+  ├── index.html     ← this file (structure + content)
+  ├── style.css      ← all visual styles (edit to change look)
+  ├── profile.jpg    ← your photo  (replace to update photo)
+  └── resume.pdf     ← your resume (replace to update resume)
+  ============================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cur" id="cur"></div>
+<div class="crr" id="crr"></div>
+
+<!-- Animated canvas background -->
+<canvas id="bgc"></canvas>
+
+<!-- ══════════════════════════════════════════
+     NAV
+     ══════════════════════════════════════════ -->
+<nav id="nav">
+  <div class="logo">
+    <span class="logo-g">PORTFOLIO</span>
+  </div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="resume.pdf" download="Maheedhar_Sai_Resume.pdf" class="nav-resume">↓ Resume</a>
+    <a href="mailto:momtrimo@gmu.edu" class="nav-cta">Hire Me</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     HERO
+     ══════════════════════════════════════════ -->
+<section id="hero">
+
+  <div class="hero-content">
+    <div class="h-eye">
+      Available for full-time roles
+      <span class="avail">● Open to Work</span>
+    </div>
+
+    <div class="role-badge">Software Engineer &nbsp;·&nbsp; DevOps &nbsp;·&nbsp; AI/ML &nbsp;·&nbsp; Agentic AI</div>
+
+    <h1 class="h-title">
+      <span class="l1">Maheedhar <span class="l1-accent">Sai</span></span>
+      <span class="l2">Omtri Mohan<span class="cursor-blink">_</span></span>
+    </h1>
+
+    <p class="h-sub">
+      <strong>Software Engineer</strong> with 3+ years building scalable cloud systems, containerized infrastructure,
+      and production AI/ML pipelines. Published researcher in <strong>multi-agent LLM systems</strong>,
+      with hands-on expertise in Kubernetes, CI/CD automation, RAG pipelines, and distributed backends.
+      M.S. Computer Science graduate from <strong>George Mason University</strong> (2026).
+    </p>
+
+    <div class="h-pills">
+      <span class="hpill">Python · Java · SQL</span>
+      <span class="hpill">Docker · Kubernetes</span>
+      <span class="hpill">AWS · CI/CD · Jenkins</span>
+      <span class="hpill">LangChain · LangGraph</span>
+      <span class="hpill">RAG · GPT-4 · BERT</span>
+      <span class="hpill">React · Spring Boot</span>
+      <span class="hpill">Multi-Agent AI</span>
+      <span class="hpill">Microservices</span>
+    </div>
+
+    <div class="h-stats">
+      <div class="hs"><div class="n">3+</div><div class="l">Years SWE</div></div>
+      <div class="hs"><div class="n">60%</div><div class="l">Deploy Effort Cut</div></div>
+      <div class="hs"><div class="n">50%</div><div class="l">MTTD Reduction</div></div>
+      <div class="hs"><div class="n">2</div><div class="l">arXiv Papers</div></div>
+      <div class="hs"><div class="n">M.S.</div><div class="l">CS · GMU · 2026</div></div>
+    </div>
+
+    <div class="h-cta">
+      <a href="#contact" class="btn-p">Get In Touch</a>
+      <a href="#experience" class="btn-s">View My Work →</a>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       PROFILE PHOTO
+       TO REPLACE: swap out profile.jpg file
+       ══════════════════════════════════════ -->
+  <div class="photo-w">
+    <div class="photo-o">
+      <div class="r3"></div>
+      <div class="r2"></div>
+      <div class="r1"></div>
+      <img src="profile.jpg" alt="Maheedhar Sai Omtri Mohan" class="photo-img"/>
+      <div class="photo-glow"></div>
+    </div>
+    <div class="photo-badge">
+      <span class="dot"></span>Open to Opportunities
+    </div>
+  </div>
+
+  <div class="scroll-i">
+    <div class="scroll-l"></div>
+    Scroll
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     ABOUT
+     ══════════════════════════════════════════ -->
+<section id="about">
+  <div class="wrap">
+    <div class="agrid">
+      <div class="at rv">
+        <div class="lbl">About Me</div>
+        <h2 class="h2">I don't just write code —<br><em>I architect outcomes</em></h2>
+
+        <p>I'm <strong>Maheedhar Sai</strong>, a Software Engineer who operates at the intersection of <strong>cloud infrastructure, DevOps automation, and production AI/ML systems</strong>. Over 3+ years I've built systems that don't just work — they scale, recover, and improve on their own.</p>
+
+        <p>What sets me apart: I've taken products from <em>idea to deployed container</em>, zero to observable microservice, and research paper to benchmarked production pipeline. I've shipped <strong>CI/CD automation that cut release effort by 60%</strong>, built <strong>RAG systems that slashed LLM costs by 40%</strong>, and authored <strong>2 published AI research papers</strong> — backed by an <strong>M.S. in Computer Science from George Mason University</strong>.</p>
+
+        <p>I'm driven by a simple belief: <strong>great engineering is invisible</strong>. Infrastructure should provision itself. Pipelines should self-validate. AI should explain its reasoning. I build toward that standard every day.</p>
+
+        <!-- About highlights row -->
+        <div class="about-highlights rv">
+          <div class="ah-item">
+            <span class="ah-icon">🎓</span>
+            <div>
+              <div class="ah-title">M.S. Computer Science</div>
+              <div class="ah-sub">George Mason University · Graduated 2026</div>
+            </div>
+          </div>
+          <div class="ah-item">
+            <span class="ah-icon">📄</span>
+            <div>
+              <div class="ah-title">2 Published Papers</div>
+              <div class="ah-sub">arXiv · Multi-Agent AI · Multilingual NLP</div>
+            </div>
+          </div>
+          <div class="ah-item">
+            <span class="ah-icon">🚀</span>
+            <div>
+              <div class="ah-title">3+ Years Shipped</div>
+              <div class="ah-sub">Full-stack · DevOps · AI/ML Systems</div>
+            </div>
+          </div>
+          <div class="ah-item">
+            <span class="ah-icon">🌐</span>
+            <div>
+              <div class="ah-title">Available Now</div>
+              <div class="ah-sub">Fairfax, VA, USA · Open to Relocate</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="a-info">
+          <div class="ai"><div class="il">Location</div><div class="iv">Fairfax, VA, USA</div></div>
+          <div class="ai"><div class="il">Status</div><div class="iv">✅ Available · Now</div></div>
+          <div class="ai"><div class="il">Email</div><div class="iv">momtrimo@gmu.edu</div></div>
+          <div class="ai"><div class="il">Phone</div><div class="iv">+1 (571) 663-8140</div></div>
+        </div>
+      </div>
+
+      <div class="mc rv d2">
+        <div class="ct">Quantified Impact</div>
+        <div class="mr"><span class="mn">60%</span><span class="ml">reduction in release effort via CI/CD automation</span></div>
+        <div class="mb"><div class="mf" data-w="60"></div></div>
+        <div class="mr"><span class="mn">50%</span><span class="ml">faster incident detection via ELK + distributed tracing</span></div>
+        <div class="mb"><div class="mf" data-w="50"></div></div>
+        <div class="mr"><span class="mn">40%</span><span class="ml">LLM inference cost cut via Redis semantic caching</span></div>
+        <div class="mb"><div class="mf" data-w="40"></div></div>
+        <div class="mr"><span class="mn">35%</span><span class="ml">page load improvement via CDN &amp; code splitting</span></div>
+        <div class="mb"><div class="mf" data-w="35"></div></div>
+        <div class="mr"><span class="mn">30%</span><span class="ml">LLM interpretability gain — TRUST Agents (arXiv)</span></div>
+        <div class="mb"><div class="mf" data-w="30"></div></div>
+        <div class="mr"><span class="mn">2×</span><span class="ml">backend throughput via connection pooling &amp; query tuning</span></div>
+        <div class="mb"><div class="mf" data-w="70"></div></div>
+
+        <!-- What I bring -->
+        <div class="about-bring">
+          <div class="ab-title">What I bring to your team</div>
+          <div class="ab-row"><span class="ab-dot"></span><span>End-to-end ownership — infra to AI inference</span></div>
+          <div class="ab-row"><span class="ab-dot"></span><span>Published research + production engineering combined</span></div>
+          <div class="ab-row"><span class="ab-dot"></span><span>Polyglot stack: Python · Java · JS · Bash · SQL</span></div>
+          <div class="ab-row"><span class="ab-dot"></span><span>Kubernetes · Terraform · Docker — IaC first mindset</span></div>
+          <div class="ab-row"><span class="ab-dot"></span><span>LLM / RAG / Multi-Agent AI in production</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SKILLS
+     ══════════════════════════════════════════ -->
+<section id="skills">
+  <div class="wrap">
+    <div class="lbl rv">Technical Arsenal</div>
+    <h2 class="h2 rv d1">What I <em>build with</em></h2>
+    <p class="desc rv d2">Battle-tested across the full DevOps lifecycle and AI/ML stack — from Kubernetes cluster management to production LLM pipelines.</p>
+    <div class="sgrid">
+      <div class="sc rv">
+        <div class="sci">☁️</div>
+        <div class="sct">DevOps &amp; Cloud</div>
+        <div class="stags">
+          <span class="stag">Docker</span><span class="stag">Kubernetes</span><span class="stag">Helm</span>
+          <span class="stag">Terraform</span><span class="stag">Jenkins</span><span class="stag">GitHub Actions</span>
+          <span class="stag">CI/CD</span><span class="stag">AWS EC2/S3/EKS</span>
+          <span class="stag">Lambda</span><span class="stag">CloudWatch</span><span class="stag">IaC</span>
+        </div>
+      </div>
+      <div class="sc rv d1">
+        <div class="sci">🤖</div>
+        <div class="sct">AI / ML Engineering</div>
+        <div class="stags">
+          <span class="stag">LangChain</span><span class="stag">LangGraph</span>
+          <span class="stag">RAG</span><span class="stag">FAISS</span><span class="stag">HuggingFace</span>
+          <span class="stag">GPT-4</span><span class="stag">BERT Fine-tuning</span>
+          <span class="stag">spaCy</span><span class="stag">Multi-Agent Systems</span>
+        </div>
+      </div>
+      <div class="sc rv d2">
+        <div class="sci">⚡</div>
+        <div class="sct">Backend &amp; Distributed Systems</div>
+        <div class="stags">
+          <span class="stag">Spring Boot</span><span class="stag">Node.js</span><span class="stag">Django</span>
+          <span class="stag">FastAPI</span><span class="stag">REST APIs</span>
+          <span class="stag">Microservices</span><span class="stag">RabbitMQ</span><span class="stag">Redis</span>
+        </div>
+      </div>
+      <div class="sc rv">
+        <div class="sci">🐍</div>
+        <div class="sct">Languages</div>
+        <div class="stags">
+          <span class="stag">Python</span><span class="stag">Java</span><span class="stag">JavaScript</span>
+          <span class="stag">SQL</span><span class="stag">Bash</span><span class="stag">C</span><span class="stag">C++</span>
+        </div>
+      </div>
+      <div class="sc rv d1">
+        <div class="sci">📊</div>
+        <div class="sct">Observability &amp; MLOps</div>
+        <div class="stags">
+          <span class="stag">Prometheus</span><span class="stag">Grafana</span>
+          <span class="stag">ELK Stack</span><span class="stag">Zipkin</span>
+          <span class="stag">RAGAS</span><span class="stag">Model Drift Monitoring</span>
+          <span class="stag">HPA</span>
+        </div>
+      </div>
+      <div class="sc rv d2">
+        <div class="sci">🗄️</div>
+        <div class="sct">Databases &amp; Frontend</div>
+        <div class="stags">
+          <span class="stag">PostgreSQL</span><span class="stag">MySQL</span>
+          <span class="stag">MongoDB</span><span class="stag">Redis</span>
+          <span class="stag">React</span><span class="stag">HTML/CSS</span><span class="stag">Bootstrap</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     EXPERIENCE
+     ══════════════════════════════════════════ -->
+<section id="experience">
+  <div class="wrap">
+    <div class="lbl rv">Work History</div>
+    <h2 class="h2 rv d1">Where I've <em>made impact</em></h2>
+    <p class="desc rv d2">3+ years of software engineering across full-stack systems, DevOps pipelines, and AI-powered platforms — with measurable outcomes at every role.</p>
+    <div class="tl">
+
+      <!-- ROLE 1 -->
+      <div class="ei">
+        <div class="edot"></div>
+        <div class="emeta">
+          <div>
+            <div class="eco">Anudip Foundation <span style="color:var(--muted);font-weight:400;font-size:.82rem">(NGO · Social Impact Ed-tech · 200K+ Learners)</span></div>
+            <div class="erl">Software Engineer — Full Stack &amp; Platform Development</div>
+            <div class="eloc">📍 India</div>
+          </div>
+          <div class="eprd">May 2023 – Dec 2023</div>
+        </div>
+        <ul class="eps">
+          <li>Engineered and deployed <strong>3 production web applications</strong> using React, Node.js, and REST APIs serving 200K+ learners — reduced average page load time by <strong>35%</strong> through lazy loading, code splitting, and CDN optimization.</li>
+          <li>Built a <strong>containerized deployment pipeline</strong> using Docker and GitHub Actions CI/CD; automated test-build-deploy cycles, cutting manual release effort by <strong>60%</strong> and eliminating environment-inconsistency bugs across staging and production.</li>
+          <li>Designed and implemented a <strong>RESTful API layer</strong> with Node.js/Express backed by PostgreSQL — optimized query plans and added connection pooling, improving backend throughput by <strong>2×</strong> under concurrent load.</li>
+          <li>Established <strong>component-level unit testing</strong> with Jest and React Testing Library; achieved 80%+ test coverage on critical user flows, reducing production regression incidents by 40%.</li>
+          <li>Mentored 8 junior developers on Git workflows, code review standards, and accessible UI patterns — reduced PR review cycle time by <strong>30%</strong> and enforced WCAG 2.1 AA compliance across all interfaces.</li>
+        </ul>
+        <div class="etags">
+          <span class="etag">React</span><span class="etag">Node.js</span><span class="etag">Express</span>
+          <span class="etag">PostgreSQL</span><span class="etag">Docker</span><span class="etag">GitHub Actions</span>
+          <span class="etag">CI/CD</span><span class="etag">Jest</span><span class="etag">REST APIs</span>
+        </div>
+      </div>
+
+      <!-- ROLE 2 -->
+      <div class="ei">
+        <div class="edot"></div>
+        <div class="emeta">
+          <div>
+            <div class="eco">Skill-Lync <span style="color:var(--muted);font-weight:400;font-size:.82rem">(Ed-tech SaaS · B2C · Series A)</span></div>
+            <div class="erl">Software Engineer — Backend Systems &amp; DevOps</div>
+            <div class="eloc">📍 India</div>
+          </div>
+          <div class="eprd">Nov 2022 – Apr 2023</div>
+        </div>
+        <ul class="eps">
+          <li>Re-architected <strong>monolithic course delivery service into microservices</strong> using Spring Boot and Docker Compose — decoupled 4 core modules (auth, enrollment, content, payments), enabling independent scaling and reducing deploy risk.</li>
+          <li>Configured and maintained <strong>AWS infrastructure</strong> (EC2, S3, RDS, CloudWatch) for production workloads — set up auto-scaling groups and CloudWatch alarms that reduced p99 response latency by <strong>25%</strong> during traffic spikes.</li>
+          <li>Implemented a <strong>Jenkins-based CI/CD pipeline</strong> with multi-stage Docker builds, automated integration tests, and blue-green deployments — cut release cycle from weekly to <strong>daily deploys</strong> with zero downtime.</li>
+          <li>Authored <strong>Terraform IaC scripts</strong> for reproducible environment provisioning across dev, staging, and production — eliminated manual config drift and reduced environment spin-up time from 4 hours to <strong>under 15 minutes</strong>.</li>
+          <li>Integrated <strong>structured logging and distributed tracing</strong> using ELK Stack (Elasticsearch, Logstash, Kibana) across 6 services — reduced mean time to detect (MTTD) production issues by <strong>50%</strong>.</li>
+        </ul>
+        <div class="etags">
+          <span class="etag">Spring Boot</span><span class="etag">Docker</span><span class="etag">Kubernetes</span>
+          <span class="etag">AWS EC2/S3/RDS</span><span class="etag">Jenkins</span><span class="etag">Terraform</span>
+          <span class="etag">ELK Stack</span><span class="etag">Microservices</span><span class="etag">Blue-Green Deploy</span>
+        </div>
+      </div>
+
+      <!-- ROLE 3 -->
+      <div class="ei">
+        <div class="edot"></div>
+        <div class="emeta">
+          <div>
+            <div class="eco">VVT Solutions <span style="color:var(--muted);font-weight:400;font-size:.82rem">(Digital Agency · India)</span></div>
+            <div class="erl">Junior Software Engineer — Full Stack &amp; Automation</div>
+            <div class="eloc">📍 India</div>
+          </div>
+          <div class="eprd">Apr 2021 – Sep 2022</div>
+        </div>
+        <ul class="eps">
+          <li>Built and maintained <strong>5+ client web applications</strong> end-to-end using Python (Django/Flask), JavaScript, and MySQL — delivered features on tight sprint cycles with consistent on-time delivery.</li>
+          <li>Developed <strong>Python automation scripts</strong> for data ingestion, report generation, and scheduled ETL jobs using Celery and Redis — reduced manual operational effort by <strong>70%</strong> across 3 internal workflows.</li>
+          <li>Implemented <strong>JWT-based authentication and RBAC</strong> for multi-tenant SaaS features — secured APIs with input validation, rate limiting, and OWASP best practices, achieving zero auth-related security incidents.</li>
+          <li>Containerized legacy Django applications into <strong>Docker images</strong> with environment-based configs — enabled consistent dev/prod parity and reduced onboarding time for new developers from 2 days to <strong>under 2 hours</strong>.</li>
+        </ul>
+        <div class="etags">
+          <span class="etag">Python</span><span class="etag">Django</span><span class="etag">Flask</span>
+          <span class="etag">MySQL</span><span class="etag">Redis</span><span class="etag">Celery</span>
+          <span class="etag">Docker</span><span class="etag">JWT</span><span class="etag">RBAC</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PROJECTS
+     ══════════════════════════════════════════ -->
+<section id="projects">
+  <div class="wrap">
+    <div class="lbl rv">Notable Work</div>
+    <h2 class="h2 rv d1">Things I've <em>built</em></h2>
+    <div class="pgrid">
+
+      <!-- FEATURED: TRUST Agents -->
+      <div class="pc agentic feat rv">
+        <div class="pn">⭐ RESEARCH — George Mason University · Published arXiv:2604.12184 · Sept–Dec 2025</div>
+        <div class="pt">TRUST Agents: Multi-Agent Fact-Checking System</div>
+        <div class="p-stack">
+          <span class="ps-badge ps-ai">GPT-4</span>
+          <span class="ps-badge ps-ai">LangGraph</span>
+          <span class="ps-badge ps-ai">RAG</span>
+          <span class="ps-badge ps-py">Python</span>
+          <span class="ps-badge ps-py">spaCy</span>
+          <span class="ps-badge ps-py">BERT</span>
+          <span class="ps-badge ps-py">HuggingFace</span>
+        </div>
+        <ul class="phi">
+          <li><span class="phi-icon">🏗️</span><div><strong>Architecture</strong> — Orchestrated 4 specialized LLM agents (Claim Extractor, Evidence Retrieval, Verifier, Logic Aggregator) via LangGraph with Delphi consensus voting for high-fidelity decision tracing</div></li>
+          <li><span class="phi-icon">🧠</span><div><strong>NLP Engine</strong> — Built a Claim Decomposition Engine using spaCy NER + dependency parsing to break complex statements into atomic verifiable sub-claims with custom AND/OR/IMPLIES logic aggregation</div></li>
+          <li><span class="phi-icon">📊</span><div><strong>Benchmark</strong> — Evaluated against 7 SOTA methods on the 12.8K LIAR political dataset — <strong>65.2% accuracy</strong> with fine-tuned BERT, <strong>30% interpretability gain</strong> over monolithic baselines</div></li>
+          <li><span class="phi-icon">🔐</span><div><strong>Safety Signal</strong> — Formalized 70–82% model uncertainty as a production Human-in-the-Loop escalation signal for misinformation detection systems</div></li>
+        </ul>
+        <div class="p-metrics-row">
+          <div class="p-metric"><span class="p-mn">30%</span><span class="p-ml">Interpretability Gain</span></div>
+          <div class="p-metric"><span class="p-mn">65.2%</span><span class="p-ml">LIAR Accuracy</span></div>
+          <div class="p-metric"><span class="p-mn">4</span><span class="p-ml">LLM Agents</span></div>
+          <div class="p-metric"><span class="p-mn">7</span><span class="p-ml">SOTA Methods Beat</span></div>
+        </div>
+        <div class="arch-row">
+          <span class="arch-pill">Claim Decomposer</span>
+          <span class="arch-pill">→ RAG Retrieval</span>
+          <span class="arch-pill">→ Verifier Agent</span>
+          <span class="arch-pill">→ Logic Aggregator</span>
+          <span class="arch-pill">Delphi Consensus</span>
+          <span class="arch-pill">HITL Escalation</span>
+        </div>
+      </div>
+
+      <!-- PROJECT 01: Kubernetes MLOps Platform -->
+      <div class="pc feat rv d1">
+        <div class="pn">01 — DEVOPS · MLOPS</div>
+        <div class="pt">Kubernetes-Orchestrated MLOps Inference Platform</div>
+        <div class="p-stack">
+          <span class="ps-badge ps-ops">Kubernetes</span>
+          <span class="ps-badge ps-ops">Docker</span>
+          <span class="ps-badge ps-ops">Helm</span>
+          <span class="ps-badge ps-ops">Jenkins</span>
+          <span class="ps-badge ps-obs">Prometheus</span>
+          <span class="ps-badge ps-obs">Grafana</span>
+        </div>
+        <ul class="phi">
+          <li><span class="phi-icon">⚙️</span><div><strong>Infrastructure</strong> — Containerized ML inference services with Docker, configured Helm charts for dev/staging/prod multi-environment deployments with automated promotion gates</div></li>
+          <li><span class="phi-icon">🔄</span><div><strong>CI/CD Pipeline</strong> — Built Jenkins pipelines with model validation gates, integration tests, and automated rollback — enabling daily releases with zero-downtime deploys</div></li>
+          <li><span class="phi-icon">📈</span><div><strong>Observability</strong> — Integrated Prometheus + Grafana dashboards for real-time model drift monitoring, GPU utilization, and SRE-style alerting across ML workloads</div></li>
+          <li><span class="phi-icon">⚡</span><div><strong>Autoscaling</strong> — Implemented HPA policies tuned to inference load — sustained <strong>99.9% uptime</strong> under <strong>3× traffic bursts</strong> with zero SLA breaches</div></li>
+        </ul>
+        <div class="p-metrics-row">
+          <div class="p-metric"><span class="p-mn">99.9%</span><span class="p-ml">Uptime</span></div>
+          <div class="p-metric"><span class="p-mn">3×</span><span class="p-ml">Traffic Burst</span></div>
+          <div class="p-metric"><span class="p-mn">3</span><span class="p-ml">Environments</span></div>
+        </div>
+        <div class="arch-row">
+          <span class="arch-pill">Docker Build</span>
+          <span class="arch-pill">→ Jenkins</span>
+          <span class="arch-pill">→ K8s (Helm)</span>
+          <span class="arch-pill">→ Prometheus</span>
+          <span class="arch-pill">HPA</span>
+        </div>
+      </div>
+
+      <!-- PROJECT 02: RAG Knowledge Assistant -->
+      <div class="pc rv">
+        <div class="pn">02 — AI/ML · LLM ENGINEERING</div>
+        <div class="pt">Enterprise RAG Knowledge Assistant</div>
+        <div class="p-stack">
+          <span class="ps-badge ps-ai">LangChain</span>
+          <span class="ps-badge ps-ai">FAISS</span>
+          <span class="ps-badge ps-ai">BM25</span>
+          <span class="ps-badge ps-cloud">AWS Lambda</span>
+          <span class="ps-badge ps-ops">Redis</span>
+        </div>
+        <ul class="phi">
+          <li><span class="phi-icon">🔍</span><div><strong>Hybrid Retrieval</strong> — Combined dense semantic search (FAISS + OpenAI embeddings) with BM25 sparse retrieval — <strong>28% better answer relevance</strong> over pure dense baseline</div></li>
+          <li><span class="phi-icon">💰</span><div><strong>Semantic Cache</strong> — Redis caching layer for redundant LLM API calls — <strong>40% inference cost reduction</strong> in production with consistent response quality</div></li>
+          <li><span class="phi-icon">☁️</span><div><strong>Serverless Deploy</strong> — AWS Lambda + API Gateway for auto-scaling — supports burst traffic with <strong>&lt;500ms p95</strong> latency under concurrent load</div></li>
+          <li><span class="phi-icon">✅</span><div><strong>Evaluation</strong> — RAGAS pipeline measuring faithfulness, answer relevancy, and context precision for continuous output quality tracking</div></li>
+        </ul>
+        <div class="p-metrics-row">
+          <div class="p-metric"><span class="p-mn">28%</span><span class="p-ml">Relevance Gain</span></div>
+          <div class="p-metric"><span class="p-mn">40%</span><span class="p-ml">Cost Reduction</span></div>
+          <div class="p-metric"><span class="p-mn">&lt;500ms</span><span class="p-ml">p95 Latency</span></div>
+        </div>
+      </div>
+
+      <!-- PROJECT 03: Multilingual LM Research -->
+      <div class="pc rv d1">
+        <div class="pn">03 — NLP RESEARCH · Published arXiv:2502.04269 · Feb 2025</div>
+        <div class="pt">Multilingual LLM Cross-lingual Evaluation Framework</div>
+        <div class="p-stack">
+          <span class="ps-badge ps-ai">HuggingFace</span>
+          <span class="ps-badge ps-ai">BLOOM 176B</span>
+          <span class="ps-badge ps-ai">Qwen</span>
+          <span class="ps-badge ps-py">Python</span>
+          <span class="ps-badge ps-py">spaCy</span>
+        </div>
+        <ul class="phi">
+          <li><span class="phi-icon">🌍</span><div><strong>Scale</strong> — Automated evaluation across <strong>12 language pairs</strong> spanning high-resource (English, French) and low-resource (Swahili, Bengali) scenarios</div></li>
+          <li><span class="phi-icon">🔬</span><div><strong>Tasks</strong> — Built pipelines for NER, sentence similarity, and multi-label text classification using HuggingFace Transformers with cosine embedding similarity metrics</div></li>
+          <li><span class="phi-icon">📉</span><div><strong>Findings</strong> — Surfaced systematic cross-lingual transfer gaps between BLOOM (176B) and Qwen — informing fine-tuning strategies for underrepresented languages</div></li>
+          <li><span class="phi-icon">📄</span><div><strong>Publication</strong> — Peer-reviewed and published on arXiv — contributing to open research in multilingual model evaluation</div></li>
+        </ul>
+        <div class="p-metrics-row">
+          <div class="p-metric"><span class="p-mn">12</span><span class="p-ml">Language Pairs</span></div>
+          <div class="p-metric"><span class="p-mn">176B</span><span class="p-ml">BLOOM Params</span></div>
+          <div class="p-metric"><span class="p-mn">3</span><span class="p-ml">NLP Tasks</span></div>
+        </div>
+      </div>
+
+      <!-- PROJECT 04: Edge CV -->
+      <div class="pc rv">
+        <div class="pn">04 — COMPUTER VISION · EDGE AI</div>
+        <div class="pt">Real-Time Edge Surveillance &amp; Anomaly Detection</div>
+        <div class="p-stack">
+          <span class="ps-badge ps-py">Python</span>
+          <span class="ps-badge ps-py">OpenCV</span>
+          <span class="ps-badge ps-py">NumPy</span>
+          <span class="ps-badge ps-cloud">AWS S3</span>
+          <span class="ps-badge ps-ops">MQTT</span>
+        </div>
+        <ul class="phi">
+          <li><span class="phi-icon">🎥</span><div><strong>Pipeline</strong> — Real-time MOG2 + KNN background subtraction on Raspberry Pi 4 — <strong>24 FPS</strong> on constrained hardware via ROI-based processing and NumPy vectorization</div></li>
+          <li><span class="phi-icon">⚡</span><div><strong>Optimization</strong> — Frame skipping + vectorized ops reduced CPU usage by <strong>85%</strong> versus naive OpenCV loop implementation</div></li>
+          <li><span class="phi-icon">📡</span><div><strong>Alerts</strong> — MQTT-based real-time alert transmission to monitoring dashboard with cloud AWS S3 forensic frame archiving</div></li>
+          <li><span class="phi-icon">🔌</span><div><strong>Extensibility</strong> — Pluggable model interface — supports YOLO and custom CNN classifiers without pipeline changes</div></li>
+        </ul>
+        <div class="p-metrics-row">
+          <div class="p-metric"><span class="p-mn">24fps</span><span class="p-ml">Edge Inference</span></div>
+          <div class="p-metric"><span class="p-mn">85%</span><span class="p-ml">CPU Reduction</span></div>
+        </div>
+      </div>
+
+      <!-- PROJECT 05: Cloud-Native Microservices -->
+      <div class="pc rv d1">
+        <div class="pn">05 — DEVOPS · BACKEND · AWS</div>
+        <div class="pt">Cloud-Native Microservices &amp; Observability Platform</div>
+        <div class="p-stack">
+          <span class="ps-badge ps-ops">Terraform</span>
+          <span class="ps-badge ps-cloud">AWS EKS</span>
+          <span class="ps-badge ps-ops">RabbitMQ</span>
+          <span class="ps-badge ps-obs">ELK Stack</span>
+          <span class="ps-badge ps-obs">Zipkin</span>
+        </div>
+        <ul class="phi">
+          <li><span class="phi-icon">🏛️</span><div><strong>Architecture</strong> — 4 independent Spring Boot microservices (user, content, notification, analytics) on AWS EKS communicating via REST + async RabbitMQ queues</div></li>
+          <li><span class="phi-icon">🛠️</span><div><strong>IaC</strong> — Terraform modules for VPC, ALB, security groups, and RDS — full infrastructure reproducibility, environment spin-up in <strong>under 15 minutes</strong></div></li>
+          <li><span class="phi-icon">🔭</span><div><strong>Observability</strong> — Distributed tracing with Zipkin + centralized ELK Stack logging — <strong>50% faster MTTD</strong> on production incidents</div></li>
+          <li><span class="phi-icon">🚀</span><div><strong>Deployment</strong> — Canary deployment strategy via AWS CodeDeploy — limits blast radius of releases and enables instant rollback on anomaly detection</div></li>
+        </ul>
+        <div class="p-metrics-row">
+          <div class="p-metric"><span class="p-mn">50%</span><span class="p-ml">MTTD Reduction</span></div>
+          <div class="p-metric"><span class="p-mn">&lt;15min</span><span class="p-ml">Env Spin-up</span></div>
+          <div class="p-metric"><span class="p-mn">4</span><span class="p-ml">Microservices</span></div>
+        </div>
+        <div class="arch-row">
+          <span class="arch-pill">Terraform IaC</span>
+          <span class="arch-pill">→ EKS Cluster</span>
+          <span class="arch-pill">→ 4 Services</span>
+          <span class="arch-pill">RabbitMQ</span>
+          <span class="arch-pill">ELK + Zipkin</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PUBLICATIONS
+     ══════════════════════════════════════════ -->
+<section id="publications">
+  <div class="wrap">
+    <div class="lbl rv">Research Output</div>
+    <h2 class="h2 rv d1">Published <em>research</em></h2>
+    <p class="desc rv d2">Peer-reviewed research published on arXiv — advancing the frontier of multi-agent AI and multilingual NLP.</p>
+    <div class="hgrid">
+
+      <div class="hc rv">
+        <div class="hn">PUBLICATION 01 — Multi-Agent AI · Sept–Dec 2025</div>
+        <div class="ht">TRUST Agents: A Collaborative Multi-Agent Framework for Fake News Detection, Explainable Verification, and Logic-Aware Claim Reasoning</div>
+        <ul class="hpts">
+          <li>Proposed a <strong>4-agent collaborative pipeline</strong> for fake news detection with explainable decision tracing — enhancing interpretability by 30% compared to monolithic models via architectural decomposition.</li>
+          <li>Analyzed agent uncertainty across configurations, identifying <strong>70–82% uncertain prediction rates</strong> and formalizing model conservatism as an actionable signal for human-in-the-loop escalation in production misinformation systems.</li>
+        </ul>
+        <div class="htags">
+          <span class="htag">Multi-Agent LLM</span><span class="htag">Fake News Detection</span>
+          <span class="htag">Explainable AI</span><span class="htag">arXiv:2604.12184</span>
+        </div>
+      </div>
+
+      <div class="hc rv d2">
+        <div class="hn">PUBLICATION 02 — Multilingual NLP · Feb 2025</div>
+        <div class="ht">How Does A Multilingual LM Handle Multiple Languages?</div>
+        <ul class="hpts">
+          <li>Evaluated <strong>cross-lingual understanding and semantic consistency</strong> in large multilingual models via NER, sentence similarity, and text classification pipelines across high- and low-resource language pairs.</li>
+          <li>Benchmarked <strong>BLOOM and Qwen</strong> to identify limitations in multilingual generalization and linguistic representation using embedding-based similarity metrics.</li>
+        </ul>
+        <div class="htags">
+          <span class="htag">Multilingual NLP</span><span class="htag">HuggingFace</span>
+          <span class="htag">Cross-lingual Transfer</span><span class="htag">arXiv:2502.04269</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     EDUCATION
+     ══════════════════════════════════════════ -->
+<section id="education">
+  <div class="wrap">
+    <div class="lbl rv">Academic Background</div>
+    <h2 class="h2 rv d1">Education &amp; <em>Training</em></h2>
+
+    <div class="egrid rv d2">
+      <div class="ecard feat">
+        <div class="ey">Jan 2024 – May 2026</div>
+        <div class="ed2">Master of Science, Computer Science</div>
+        <div class="es2">George Mason University · Fairfax, VA, USA</div>
+        <span class="egpa">🎓 Graduated · May 2026</span>
+      </div>
+      <div class="ecard">
+        <div class="ey">Graduated Apr 2022</div>
+        <div class="ed2">B.Tech in Computer Science &amp; Engineering</div>
+        <div class="es2">Hindustan Institute of Technology &amp; Science · Chennai, India</div>
+        <span class="egpa">★ GPA 8.44 / 10</span>
+      </div>
+    </div>
+
+    <div class="cw-wrap rv">
+      <div class="lbl" style="margin-bottom:1rem">Trainings &amp; Workshops</div>
+      <div class="cw-grid">
+        <div class="cw-item"><span class="cw-code">edX</span><span class="cw-name">CS50's Web Programming with Python and JavaScript</span></div>
+        <div class="cw-item"><span class="cw-code">Coursera</span><span class="cw-name">Python for Everybody</span></div>
+        <div class="cw-item"><span class="cw-code">IIT</span><span class="cw-name">Data Science Workshop — IIT Chennai</span></div>
+        <div class="cw-item"><span class="cw-code">CSI</span><span class="cw-name">IoT using Arduino Workshop — CSI &amp; Dept. of CSE</span></div>
+      </div>
+    </div>
+
+    <div class="lbl rv" style="margin-top:3rem">Leadership</div>
+    <div class="cgrid">
+      <div class="citem rv">Class Representative — Department of Computer Science, Hindustan University</div>
+      <div class="citem rv d1">CSI Accredited Student Member — Computer Society of India</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     RESUME
+     TO UPDATE: replace resume.pdf in this folder
+     ══════════════════════════════════════════ -->
+<section id="resume">
+  <div class="wrap" style="text-align:center">
+    <div class="lbl rv" style="justify-content:center">Resume</div>
+    <h2 class="h2 rv d1" style="text-align:center">Download My <em>Resume</em></h2>
+    <p class="desc rv d2" style="max-width:480px;margin-left:auto;margin-right:auto;text-align:center">Full-stack engineering, AI/ML depth, published research, and a track record of shipping polished products.</p>
+
+    <div class="resume-card rv d2">
+      <div class="resume-preview">
+        <div class="resume-preview-header">
+          <span class="rph-dot" style="background:#ff5f57"></span>
+          <span class="rph-dot" style="background:#febc2e"></span>
+          <span class="rph-dot" style="background:#28c840"></span>
+          <span style="font-family:var(--fm);font-size:.62rem;color:var(--muted);margin-left:.5rem">Maheedhar_Sai_Resume.pdf</span>
+        </div>
+        <div class="resume-preview-body">
+          <div class="rpb-name">MAHEEDHAR SAI OMTRI MOHAN</div>
+          <div class="rpb-contact">momtrimo@gmu.edu · +1 (571) 663-8140 · Fairfax, VA</div>
+          <div class="rpb-divider"></div>
+          <div class="rpb-sh">PROFESSIONAL SUMMARY</div>
+          <div class="rpb-body">Software Engineer with 3+ years across full-stack development, DevOps infrastructure, and AI/ML systems. 60% release effort cut via CI/CD · 50% faster incident detection · 2 published arXiv papers · M.S. CS, George Mason University.</div>
+          <div class="rpb-divider"></div>
+          <div class="rpb-sh">EXPERIENCE</div>
+          <div class="rpb-job">Software Engineer — Anudip Foundation · May 2023 – Dec 2023</div>
+          <div class="rpb-job">Software Engineer — Skill-Lync · Nov 2022 – Apr 2023</div>
+          <div class="rpb-job">Junior Software Engineer — VVT Solutions · Apr 2021 – Sep 2022</div>
+          <div class="rpb-divider"></div>
+          <div class="rpb-sh">EDUCATION</div>
+          <div class="rpb-job">M.S. Computer Science — George Mason University · Graduated 2026</div>
+          <div class="rpb-job">B.Tech CSE — Hindustan Institute of Technology &amp; Science · 2022</div>
+          <div class="rpb-divider"></div>
+          <div class="rpb-sh">SKILLS</div>
+          <div class="rpb-body">Python · Java · JavaScript · Docker · Kubernetes · Terraform · AWS · LangChain · RAG · LangGraph · Spring Boot · React · PostgreSQL</div>
+          <div class="resume-shimmer"></div>
+        </div>
+      </div>
+
+      <div class="resume-info">
+        <div class="resume-file-icon">📄</div>
+        <div class="resume-file-name">Maheedhar_Sai<br>_Resume.pdf</div>
+        <div class="resume-meta-row">
+          <span class="resume-meta-item"><span class="rmi-label">Format</span><span class="rmi-val">PDF</span></span>
+          <span class="resume-meta-item"><span class="rmi-label">Updated</span><span class="rmi-val">2026</span></span>
+          <span class="resume-meta-item"><span class="rmi-label">Pages</span><span class="rmi-val">1</span></span>
+        </div>
+        <div class="resume-highlights">
+          <div class="rh-item"><span class="rh-dot"></span>DevOps: Docker · K8s · Terraform · CI/CD</div>
+          <div class="rh-item"><span class="rh-dot"></span>AI/ML: LangGraph · RAG · BERT · HuggingFace</div>
+          <div class="rh-item"><span class="rh-dot"></span>2 Published arXiv Research Papers</div>
+          <div class="rh-item"><span class="rh-dot"></span>AWS · EKS · Lambda · CloudWatch</div>
+          <div class="rh-item"><span class="rh-dot"></span>M.S. CS · George Mason University · 2026</div>
+        </div>
+        <a href="resume.pdf" download="Maheedhar_Sai_Resume.pdf" class="resume-dl-btn">
+          <span class="dl-icon">↓</span> Download Resume
+        </a>
+        <div class="resume-note">ATS-Optimised · 1 Page · No login required</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CONTACT
+     ══════════════════════════════════════════ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="con-w rv">
+      <div class="lbl" style="justify-content:center;margin-bottom:1.5rem">Let's Build Something</div>
+      <h2 class="con-big">Ready to make an <em>impact</em></h2>
+      <p class="con-desc">Open to <strong>DevOps Engineer</strong> and <strong>AI/ML Engineer</strong> roles. I bring containerized cloud infrastructure expertise, production LLM systems, published AI research, and a track record of engineering systems that scale reliably.</p>
+      <div class="con-links">
+        <a href="mailto:momtrimo@gmu.edu" class="clink">📧 momtrimo@gmu.edu</a>
+        <a href="mailto:maheedhar.msinusa@gmail.com" class="clink">📧 maheedhar.msinusa@gmail.com</a>
+        <a href="tel:+15716638140" class="clink">📱 +1 (571) 663-8140</a>
+        <a href="https://linkedin.com/in/omtri-m-maheedhar-sai" target="_blank" class="clink">💼 LinkedIn</a>
+        <a href="https://arxiv.org/abs/2604.12184" target="_blank" class="clink">📑 TRUST Agents Paper</a>
+        <a href="https://arxiv.org/abs/2502.04269" target="_blank" class="clink">📑 Multilingual LM Paper</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Crafted with precision · <span>Maheedhar Sai Omtri Mohan</span> · Fairfax, VA · 2026</p>
+</footer>
+
+<!-- ══════════════════════════════════════════
+     JAVASCRIPT — animations, cursor, canvas
+     ══════════════════════════════════════════ -->
+<script>
+// Custom cursor
+const cur = document.getElementById('cur'), crr = document.getElementById('crr');
+let mx = 0, my = 0, rx = 0, ry = 0;
+document.addEventListener('mousemove', e => {
+  mx = e.clientX; my = e.clientY;
+  cur.style.left = mx + 'px'; cur.style.top = my + 'px';
+});
+(function aR() {
+  rx += (mx - rx) * .13; ry += (my - ry) * .13;
+  crr.style.left = rx + 'px'; crr.style.top = ry + 'px';
+  requestAnimationFrame(aR);
+})();
+document.querySelectorAll('a, button, .sc, .pc, .hc, .ecard, .cw-item').forEach(el => {
+  el.addEventListener('mouseenter', () => { cur.classList.add('h'); crr.classList.add('h'); });
+  el.addEventListener('mouseleave', () => { cur.classList.remove('h'); crr.classList.remove('h'); });
+});
+
+// Canvas particle background
+const canvas = document.getElementById('bgc'), ctx = canvas.getContext('2d');
+let W, H;
+function rsz() { W = canvas.width = innerWidth; H = canvas.height = innerHeight; }
+rsz(); addEventListener('resize', rsz);
+class P {
+  constructor() { this.r(); }
+  r() {
+    this.x = Math.random() * W; this.y = Math.random() * H;
+    this.vx = (Math.random() - .5) * .33; this.vy = (Math.random() - .5) * .33;
+    this.rad = Math.random() * 1.3 + .3;
+    this.a = Math.random() * .32 + .05;
+    this.c = Math.random() < .5 ? '0,255,179' : '99,102,241';
+  }
+  u() { this.x += this.vx; this.y += this.vy; if (this.x < 0 || this.x > W || this.y < 0 || this.y > H) this.r(); }
+  d() { ctx.save(); ctx.globalAlpha = this.a; ctx.fillStyle = `rgba(${this.c},1)`; ctx.beginPath(); ctx.arc(this.x, this.y, this.rad, 0, Math.PI * 2); ctx.fill(); ctx.restore(); }
+}
+const ps = []; for (let i = 0; i < 130; i++) ps.push(new P());
+function dG() {
+  ctx.save(); ctx.globalAlpha = .018; ctx.strokeStyle = '#00ffb3'; ctx.lineWidth = .5;
+  for (let x = 0; x < W; x += 90) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+  for (let y = 0; y < H; y += 90) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+  ctx.restore();
+}
+function dL() {
+  for (let i = 0; i < ps.length; i++)
+    for (let j = i + 1; j < ps.length; j++) {
+      const dx = ps[i].x - ps[j].x, dy = ps[i].y - ps[j].y, d = Math.sqrt(dx*dx + dy*dy);
+      if (d < 110) {
+        ctx.save(); ctx.globalAlpha = (1 - d / 110) * .065;
+        ctx.strokeStyle = '#00ffb3'; ctx.lineWidth = .4;
+        ctx.beginPath(); ctx.moveTo(ps[i].x, ps[i].y); ctx.lineTo(ps[j].x, ps[j].y); ctx.stroke();
+        ctx.restore();
+      }
+    }
+}
+(function loop() { ctx.clearRect(0, 0, W, H); dG(); ps.forEach(p => { p.u(); p.d(); }); dL(); requestAnimationFrame(loop); })();
+
+// Scroll reveal + animated metric bars + project highlights
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('on');
+    // metric bars (about section)
+    e.target.querySelectorAll('.mf').forEach((b, i) => {
+      const w = parseFloat(b.dataset.w || 50);
+      setTimeout(() => { b.style.transform = `scaleX(${w / 100})`; }, i * 130);
+    });
+    // project highlight bullets
+    e.target.querySelectorAll('.phi li').forEach((li, i) => {
+      setTimeout(() => { li.classList.add('phi-on'); }, 80 + i * 80);
+    });
+    // project metrics pop
+    e.target.querySelectorAll('.p-metric').forEach((m, i) => {
+      m.style.opacity = '0';
+      setTimeout(() => {
+        m.style.transition = 'opacity .4s, transform .4s cubic-bezier(.34,1.56,.64,1)';
+        m.style.opacity = '1';
+        m.style.transform = 'scale(1) translateY(0)';
+      }, 350 + i * 70);
+    });
+  });
+}, { threshold: .08 });
+document.querySelectorAll('.rv, .ei, .mc, .pc').forEach(el => obs.observe(el));
+
+// Navbar scroll opacity + active link
+const nav = document.getElementById('nav');
+addEventListener('scroll', () => {
+  nav.style.background = scrollY > 60 ? 'rgba(2,4,9,.96)' : 'rgba(2,4,9,.75)';
+  document.querySelectorAll('nav ul a').forEach(a => {
+    const s = document.querySelector(a.getAttribute('href'));
+    if (s) { const r = s.getBoundingClientRect(); a.classList.toggle('active', r.top <= 80 && r.bottom > 80); }
+  });
+});
+
+// Subtle hero glitch
+const hl = document.querySelector('.h-title .l2');
+if (hl) setInterval(() => {
+  hl.style.textShadow = `${(Math.random()-.5)*3}px 0 rgba(0,255,179,.4),${(Math.random()-.5)*2}px 0 rgba(99,102,241,.3)`;
+  setTimeout(() => hl.style.textShadow = 'none', 80);
+}, 5500);
+</script>
+
+</body>
+</html>
